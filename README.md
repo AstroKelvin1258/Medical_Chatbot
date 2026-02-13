@@ -42,5 +42,5 @@ The chatbot is fine-tuned using the following pretrained model:
 
 ---
 
-## 📁 Project Structure
+
 
