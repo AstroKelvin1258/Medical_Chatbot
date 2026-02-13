@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter/Colab
+.ipynb_checkpoints/
+
+# Weights & Biases
+wandb/
+
+# Secrets
+.env
+*.env
+
+# Logs / outputs
+logs/
+results/
+
+# Model files (don’t push big files)
+models/
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+*.zip
+*.tar.gz
+
+# Mac junk
+.DS_Store
